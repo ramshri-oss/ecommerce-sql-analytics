@@ -125,7 +125,7 @@ ecommerce-sql-analytics/
 
 ### Run All Queries & Automated Verification
 ```bash
-git clone https://github.com/<your-username>/ecommerce-sql-analytics.git
+git clone https://github.com/ramshri-oss/ecommerce-sql-analytics.git
 cd ecommerce-sql-analytics
 
 # Run all views, 12 analytical queries, and automated trigger/ACID/index checks
